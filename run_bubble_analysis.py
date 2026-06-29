@@ -88,8 +88,8 @@ def generate_bubble_video(video_path, image_folder, save_folder, weights_path, b
     cap.release()
     
     # 4. Setup Video Writer
-    output_video_path = os.path.join(save_folder, f"vel_bubble_{bubble_id}.avi")
-    fourcc = cv2.VideoWriter_fourcc(*'MJPG')
+    output_video_path = os.path.join(save_folder, f"vel_bubble_{bubble_id}.mp4")
+    fourcc = cv2.VideoWriter_fourcc(*'mp4v')
     out = cv2.VideoWriter(output_video_path, fourcc, 10, (width, height))
     
     # Extract contours

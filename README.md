@@ -85,7 +85,7 @@ After running the script, the following visual charts and tracking results are g
 
 ### 3. Tracked Bounding Boxes & Videos
 *   **`bb-Boiling-output-120W.txt`**: Raw tracking coordinate log database (Frame ID, Track ID, Box Coordinates).
-*   **`vel_bubble_8.avi`**: A compiled high-speed video tracking the largest rising bubble (Bubble ID 8) outlined in green with red arrows showing its local boundary velocity vectors.
+*   **`vel_bubble_8.mp4`**: A compiled high-speed video tracking the largest rising bubble (Bubble ID 8) outlined in green with red arrows showing its local boundary velocity vectors.
 
 ---
 
