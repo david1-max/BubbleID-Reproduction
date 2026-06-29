@@ -73,11 +73,19 @@ python run_bubble_analysis.py
 
 ## 📊 Outputs & Results
 
-After running the script, all results are stored in the **`output_results/`** directory:
-*   **`bcfig_120W.png`**: Time-series chart showing rolling-average bubble count counts.
-*   **`vaporfig_120W.png`**: Time-series chart showing rolling-average vapor fraction trends.
-*   **`vel_bubble_8.avi`**: A compiled high-speed video tracking the largest rising bubble (Bubble ID 8) outlined in green with red arrows showing its local boundary velocity vectors.
+After running the script, the following visual charts and tracking results are generated and stored in the **`output_results/`** directory:
+
+### 1. Bubble Count Chart
+![Bubble Count Chart](output_results/bcfig_120W.png)
+*   **`bcfig_120W.png`**: Time-series chart showing the rolling average of active bubble populations.
+
+### 2. Vapor Fraction Chart
+![Vapor Fraction Chart](output_results/vaporfig_120W.png)
+*   **`vaporfig_120W.png`**: Time-series chart tracking the total vapor volume fraction over time.
+
+### 3. Tracked Bounding Boxes & Videos
 *   **`bb-Boiling-output-120W.txt`**: Raw tracking coordinate log database (Frame ID, Track ID, Box Coordinates).
+*   **`vel_bubble_8.avi`**: A compiled high-speed video tracking the largest rising bubble (Bubble ID 8) outlined in green with red arrows showing its local boundary velocity vectors.
 
 ---
 

@@ -3,37 +3,14 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# C extensions
-*.so
-
-# Distribution / packaging
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
 # Data and Models (Too large for GitHub)
 data/
 models/
-output_results/
 
-# Temporary and local visualizations
-*.npy
-*.png
-*.avi
-*.mp4
+# Ignore large binary files in output_results, but ALLOW the PNG plots!
+output_results/*.npy
+output_results/*.avi
+output_results/*.txt
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
