@@ -1,0 +1,6 @@
+numpy==1.23.0
+opencv-python
+filterpy
+super-gradients
+bubbleid
+setuptools<=80.10.2
