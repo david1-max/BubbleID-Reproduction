@@ -14,7 +14,7 @@ It segments bubble boundaries, tracks bubble lifecycles, and extracts physical p
 *   **Velocity Vector Mapping**: Tracks local interface growth velocity vectors (using cKDTree nearest-neighbor boundary mapping) and draws arrow vectors.
 *   **Visualizer Video Output**: Custom video compiler that draws the green boundaries and red velocity vectors onto the rising bubble.
 
-----
+-----
 
 ## 📂 Project Structure
 
@@ -56,7 +56,7 @@ pip install --no-build-isolation git+https://github.com/facebookresearch/detectr
 pip install numpy==1.23 opencv-python filterpy super-gradients bubbleid setuptools<=80.10.2
 ```
 
----
+----
 
 ## 🏃 How to Run the Analysis
 
