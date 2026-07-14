@@ -4,7 +4,7 @@ This repository contains a complete reproduction of the **BubbleID** deep learni
 
 It segments bubble boundaries, tracks bubble lifecycles, and extracts physical properties (like bubble counts, vapor fraction, and local interface velocities) from high-speed camera footage.
 
----
+----
 
 ## 🚀 Key Features
 
@@ -14,7 +14,7 @@ It segments bubble boundaries, tracks bubble lifecycles, and extracts physical p
 *   **Velocity Vector Mapping**: Tracks local interface growth velocity vectors (using cKDTree nearest-neighbor boundary mapping) and draws arrow vectors.
 *   **Visualizer Video Output**: Custom video compiler that draws the green boundaries and red velocity vectors onto the rising bubble.
 
----
+----
 
 ## 📂 Project Structure
 
